@@ -1,0 +1,1 @@
+{"name":"runbookgate","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"tsc --noEmit && vite build","test":"python -m unittest discover -s tests -v && node --test tests/*.test.mjs"},"dependencies":{"genlayer-js":"2.2.0","viem":"2.58.10"},"devDependencies":{"typescript":"7.0.2","vite":"8.4.2"}}
